@@ -1,0 +1,2020 @@
+%PDF-1.4
+%ту╧╙
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [8 0 R 10 0 R 12 0 R 14 0 R 16 0 R 18 0 R 20 0 R 24 0 R 26 0 R 28 0 R] /Count 10 >>
+endobj
+3 0 obj
+<< /Title <FEFF0064006F00630075006D0065006E0074> /Producer (CodeShack Text to PDF Converter) /CreationDate (D:20261222143707Z) >>
+endobj
+4 0 obj
+<< /Font << /F1 5 0 R /F2 6 0 R >> >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+7 0 obj
+<< /Length 4047 >>
+stream
+BT
+0 g
+/F2 22.8 Tf
+1 0 0 1 56.69 762.4 Tm
+(Streamlit Ц A Python Framework for) Tj
+0 g
+/F2 22.8 Tf
+1 0 0 1 56.69 730.93 Tm
+(Building Interactive Web Applications) Tj
+0 g
+/F2 16.8 Tf
+1 0 0 1 56.69 697.07 Tm
+(Introduction) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 674.49 Tm
+(Streamlit is an open-source Python framework used to develop interactive web) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 657.93 Tm
+(applications quickly and easily. It is primarily designed for Python developers, Data) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 641.37 Tm
+(Scientists, Machine Learning Engineers, and AI developers who want to build web-based) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 624.81 Tm
+(applications without having extensive knowledge of frontend technologies such as HTML,) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 608.25 Tm
+(CSS, and JavaScript.) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 587.49 Tm
+(Traditionally, developing a web application requires separate frontend and backend) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 570.93 Tm
+(technologies. For example, developers might use React JS or Angular for the frontend,) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 554.37 Tm
+(Python Flask or Django for the backend, and databases to store application data.) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 537.81 Tm
+(However, Streamlit simplifies this development process by allowing developers to create) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 521.25 Tm
+(the user interface and application logic using Python itself.) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 500.49 Tm
+(Streamlit converts Python scripts into interactive web applications that can be accessed) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 483.93 Tm
+(through a web browser. Developers can create buttons, text fields, dropdown menus,) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 467.37 Tm
+(charts, tables, file upload options, and other interactive components using simple Python) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 450.81 Tm
+(functions.) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 430.05 Tm
+(One of the major advantages of Streamlit is its simplicity. Developers can build functional) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 413.49 Tm
+(applications with only a few lines of code. It is widely used in Artificial Intelligence \(AI\),) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 396.93 Tm
+(Machine Learning \(ML\), Data Science, Data Analytics, Generative AI, and) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 380.37 Tm
+(Retrieval-Augmented Generation \(RAG\) projects.) Tj
+0 g
+/F2 16.8 Tf
+1 0 0 1 56.69 350.61 Tm
+(1. What is Streamlit?) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 328.02 Tm
+(Streamlit is a free and open-source Python library that helps developers transform Python) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 311.46 Tm
+(scripts into interactive web applications.) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 290.7 Tm
+(It provides built-in UI components that allow developers to create application interfaces) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 274.14 Tm
+(directly from Python code. Instead of writing separate HTML, CSS, and JavaScript files,) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 257.58 Tm
+(developers can use Streamlit functions to display content and handle user interactions.) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 236.82 Tm
+(For example, developers can create a simple application with a title, description, text input) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 220.26 Tm
+(field, and button using just a few lines of Python code.) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 199.5 Tm
+(Streamlit is especially useful for building prototypes and demonstrating AI and Machine) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 182.94 Tm
+(Learning models. It allows developers to showcase their models through a user-friendly) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 166.38 Tm
+(interface where users can provide inputs and view predictions or results.) Tj
+0 g
+/F2 16.8 Tf
+1 0 0 1 56.69 136.62 Tm
+(2. Why Do We Use Streamlit?) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 114.04 Tm
+(Streamlit is used because it reduces the complexity and development time involved in) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 97.48 Tm
+(creating interactive web applications.) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 76.72 Tm
+(In traditional web development, frontend and backend development are generally handled) Tj
+ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources 4 0 R /Contents 7 0 R >>
+endobj
+9 0 obj
+<< /Length 4697 >>
+stream
+BT
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 773.2 Tm
+(separately. Developers need to create UI components, establish communication between) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 756.64 Tm
+(the frontend and backend, manage application states, and handle user interactions.) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 735.88 Tm
+(Streamlit simplifies this process by providing a Python-based framework that handles) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 719.32 Tm
+(many of these tasks automatically.) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 698.56 Tm
+(The major reasons for using Streamlit include:) Tj
+0 g
+/F2 12 Tf
+1 0 0 1 56.69 677.8 Tm
+(1. Easy to Learn:) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 156.06 677.8 Tm
+(Streamlit has a simple syntax and is easy to understand, especially for) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 661.24 Tm
+(developers who already know Python.) Tj
+0 g
+/F2 12 Tf
+1 0 0 1 56.69 640.48 Tm
+(2. No Extensive Frontend Knowledge Required:) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 330.75 640.48 Tm
+(Developers do not need advanced) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 623.92 Tm
+(knowledge of HTML, CSS, or JavaScript to create basic web interfaces.) Tj
+0 g
+/F2 12 Tf
+1 0 0 1 56.69 603.16 Tm
+(3. Rapid Application Development:) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 258.06 603.16 Tm
+(Applications can be developed quickly because) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 586.6 Tm
+(Streamlit provides ready-to-use UI components.) Tj
+0 g
+/F2 12 Tf
+1 0 0 1 56.69 565.84 Tm
+(4. Python Library Integration:) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 227.39 565.84 Tm
+(It supports popular Python libraries such as Pandas,) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 549.28 Tm
+(NumPy, Matplotlib, Seaborn, Scikit-learn, TensorFlow, and PyTorch.) Tj
+0 g
+/F2 12 Tf
+1 0 0 1 56.69 528.52 Tm
+(5. Interactive Applications:) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 212.74 528.52 Tm
+(Developers can create interactive applications using buttons,) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 511.96 Tm
+(text inputs, sliders, dropdowns, and file upload components.) Tj
+0 g
+/F2 12 Tf
+1 0 0 1 56.69 491.2 Tm
+(6. Data Visualization:) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 180.06 491.2 Tm
+(Streamlit supports charts, graphs, tables, and other visualizations) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 474.64 Tm
+(to represent data effectively.) Tj
+0 g
+/F2 12 Tf
+1 0 0 1 56.69 453.88 Tm
+(7. AI and Machine Learning Integration:) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 284.74 453.88 Tm
+(It can be integrated with Machine Learning) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 437.32 Tm
+(models, Large Language Models \(LLMs\), LangChain, vector databases, and other AI) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 420.76 Tm
+(tools.) Tj
+0 g
+/F2 12 Tf
+1 0 0 1 56.69 400 Tm
+(8. Easy Deployment:) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 177.4 400 Tm
+(Streamlit applications can be deployed using Streamlit Community) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 383.44 Tm
+(Cloud and other hosting platforms.) Tj
+0 g
+/F2 16.8 Tf
+1 0 0 1 56.69 353.68 Tm
+(3. How Does Streamlit Work?) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 331.09 Tm
+(Streamlit works by executing a Python script and converting its instructions into a web) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 314.53 Tm
+(application.) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 293.77 Tm
+(The developer writes Python code using Streamlit functions. When the application is) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 277.21 Tm
+(executed, Streamlit starts a local web server and displays the application in a browser.) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 256.45 Tm
+(The working process involves the following steps:) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 64.95 238.09 Tm
+(1.) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 78.29 238.09 Tm
+(The developer creates a Python file containing application logic.) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 64.95 219.73 Tm
+(2.) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 78.29 219.73 Tm
+(Streamlit functions are imported using the streamlit library.) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 64.95 201.37 Tm
+(3.) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 78.29 201.37 Tm
+(UI components such as titles, buttons, input fields, and charts are created using) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 78.29 184.81 Tm
+(Python.) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 64.95 166.45 Tm
+(4.) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 78.29 166.45 Tm
+(The application is executed using the streamlit run command.) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 64.95 148.09 Tm
+(5.) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 78.29 148.09 Tm
+(Streamlit starts a local web server.) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 64.95 129.73 Tm
+(6.) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 78.29 129.73 Tm
+(The application is displayed in the web browser.) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 64.95 111.37 Tm
+(7.) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 78.29 111.37 Tm
+(Users interact with the application through the browser.) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 64.95 93.01 Tm
+(8.) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 78.29 93.01 Tm
+(When users interact with widgets, Streamlit generally reruns the Python script from top) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 78.29 76.45 Tm
+(to bottom to update the application.) Tj
+ET
+endstream
+endobj
+10 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources 4 0 R /Contents 9 0 R >>
+endobj
+11 0 obj
+<< /Length 3349 >>
+stream
+BT
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 773.2 Tm
+(For example, when a user enters a value into a text field and clicks a button, Streamlit) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 756.64 Tm
+(processes the interaction and updates the displayed output.) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 735.88 Tm
+(This execution model makes Streamlit applications easier to develop because developers) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 719.32 Tm
+(can manage most application logic within Python.) Tj
+0 g
+/F2 16.8 Tf
+1 0 0 1 56.69 689.56 Tm
+(4. Installation and Setup of Streamlit) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 666.97 Tm
+(Before developing a Streamlit application, Python must be installed on the system.) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 646.21 Tm
+(Streamlit can be installed using Python's package manager, pip.) Tj
+0 g
+/F2 12 Tf
+1 0 0 1 56.69 625.45 Tm
+(Step 1: Install Streamlit) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 604.69 Tm
+(Open the VS Code terminal, Command Prompt, or PowerShell and execute:) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 583.93 Tm
+(pip install streamlit) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 563.17 Tm
+(This command installs the Streamlit package and its required dependencies.) Tj
+0 g
+/F2 12 Tf
+1 0 0 1 56.69 542.41 Tm
+(Step 2: Verify the Installation) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 521.65 Tm
+(To verify whether Streamlit has been installed successfully, execute:) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 500.89 Tm
+(streamlit --version) Tj
+0 g
+/F2 12 Tf
+1 0 0 1 56.69 480.13 Tm
+(Step 3: Create a Python File) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 459.37 Tm
+(Create a Python file named app.py.) Tj
+0 g
+/F2 12 Tf
+1 0 0 1 56.69 438.61 Tm
+(Step 4: Import Streamlit) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 417.85 Tm
+(Import the Streamlit library into the Python file.) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 397.09 Tm
+(import streamlit as st) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 376.33 Tm
+(Here, streamlit is the library name, and st is the alias commonly used to access its) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 359.77 Tm
+(functions.) Tj
+0 g
+/F2 12 Tf
+1 0 0 1 56.69 339.01 Tm
+(Step 5: Run the Application) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 318.25 Tm
+(Execute the following command in the terminal:) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 297.49 Tm
+(streamlit run app.py) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 276.73 Tm
+(Streamlit starts the application and provides a local URL, generally:) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 255.97 Tm
+(http://localhost:8501) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 235.21 Tm
+(Open this URL in a browser to access the application.) Tj
+0 g
+/F2 16.8 Tf
+1 0 0 1 56.69 205.45 Tm
+(5. Basic Streamlit Application) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 182.87 Tm
+(The following example demonstrates how to create a simple web application using) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 166.31 Tm
+(Streamlit.) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 145.55 Tm
+(import streamlit as st# Application titlest.title\("My First Streamlit Application"\)# Display a) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 128.99 Tm
+(headingst.header\("Welcome to Streamlit"\)# Display textst.write\("Streamlit is a Python) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 112.43 Tm
+(framework."\)# Display plain textst.text\("Learning Python Web Development"\)# Display) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 95.87 Tm
+(success messagest.success\("Application Started Successfully!"\)# Create a buttonif) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 79.31 Tm
+(st.button\("Click Me"\):    st.write\("Hello! Welcome to Streamlit."\)) Tj
+ET
+endstream
+endobj
+12 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources 4 0 R /Contents 11 0 R >>
+endobj
+13 0 obj
+<< /Length 3447 >>
+stream
+BT
+0 g
+/F2 12 Tf
+1 0 0 1 56.69 773.2 Tm
+(Explanation:) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 70.76 754.84 Tm
+(Х) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 78.29 754.84 Tm
+(st.title\(\) displays the main application title.) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 70.76 736.48 Tm
+(Х) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 78.29 736.48 Tm
+(st.header\(\) displays a heading.) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 70.76 718.12 Tm
+(Х) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 78.29 718.12 Tm
+(st.write\(\) displays text and other Python objects.) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 70.76 699.76 Tm
+(Х) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 78.29 699.76 Tm
+(st.text\(\) displays plain text.) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 70.76 681.4 Tm
+(Х) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 78.29 681.4 Tm
+(st.success\(\) displays a success message.) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 70.76 663.04 Tm
+(Х) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 78.29 663.04 Tm
+(st.button\(\) creates an interactive button.) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 642.28 Tm
+(When the user clicks the button, the application displays a welcome message.) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 621.52 Tm
+(This example demonstrates how easily a basic web application can be created without) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 604.96 Tm
+(writing separate frontend code.) Tj
+0 g
+/F2 16.8 Tf
+1 0 0 1 56.69 575.2 Tm
+(6. Important Streamlit Functions and Components) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 552.61 Tm
+(Streamlit provides several built-in functions that help developers create interactive web) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 536.05 Tm
+(applications.) Tj
+0 g
+/F2 12 Tf
+1 0 0 1 56.69 515.29 Tm
+(A. Text and Display Components) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 494.53 Tm
+(These components are used to display information, headings, descriptions, and formatted) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 477.97 Tm
+(content.) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 457.21 Tm
+(Function   Description) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 436.45 Tm
+(st.title\(\)   Displays the main title.) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 415.69 Tm
+(st.header\(\)   Displays a heading.) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 394.93 Tm
+(st.subheader\(\)   Displays a subheading.) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 374.17 Tm
+(st.write\(\)   Displays text, data, and objects.) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 353.41 Tm
+(st.text\(\)   Displays plain text.) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 332.65 Tm
+(st.markdown\(\)   Displays formatted Markdown content.) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 311.89 Tm
+(st.caption\(\)   Displays small caption text.) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 291.13 Tm
+(st.code\(\)   Displays code snippets.) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 270.37 Tm
+(st.latex\(\)   Displays mathematical equations.) Tj
+0 g
+/F2 12 Tf
+1 0 0 1 56.69 249.61 Tm
+(B. Input Components) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 228.85 Tm
+(Input components allow users to enter information and interact with applications.) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 208.09 Tm
+(Function   Description) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 187.33 Tm
+(st.text_input\(\)   Accepts single-line text input.) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 166.57 Tm
+(st.text_area\(\)   Accepts multiple lines of text.) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 145.81 Tm
+(st.number_input\(\)   Accepts numerical values.) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 125.05 Tm
+(st.date_input\(\)   Allows users to select a date.) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 104.29 Tm
+(st.time_input\(\)   Allows users to select a time.) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 83.53 Tm
+(st.selectbox\(\)   Creates a dropdown menu.) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 62.77 Tm
+(st.multiselect\(\)   Allows multiple selections.) Tj
+ET
+endstream
+endobj
+14 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources 4 0 R /Contents 13 0 R >>
+endobj
+15 0 obj
+<< /Length 3376 >>
+stream
+BT
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 773.2 Tm
+(st.radio\(\)   Creates radio button options.) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 752.44 Tm
+(st.checkbox\(\)   Creates a checkbox.) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 731.68 Tm
+(st.slider\(\)   Allows users to select values using a slider.) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 710.92 Tm
+(st.button\(\)   Creates a clickable button.) Tj
+0 g
+/F2 12 Tf
+1 0 0 1 56.69 690.16 Tm
+(C. File Handling Components) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 669.4 Tm
+(Streamlit also provides components for uploading and downloading files.) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 648.64 Tm
+(Function   Description) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 627.88 Tm
+(st.file_uploader\(\)   Allows users to upload files.) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 607.12 Tm
+(st.download_button\(\)   Allows users to download files.) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 586.36 Tm
+(st.image\(\)   Displays images.) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 565.6 Tm
+(st.audio\(\)   Plays audio files.) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 544.84 Tm
+(st.video\(\)   Displays video files.) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 524.08 Tm
+(These components are useful for applications that process documents, images, audio, and) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 507.52 Tm
+(other file formats.) Tj
+0 g
+/F2 12 Tf
+1 0 0 1 56.69 486.76 Tm
+(D. Data Visualization Components) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 466 Tm
+(Streamlit supports different types of data visualization.) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 445.24 Tm
+(Function   Description) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 424.48 Tm
+(st.dataframe\(\)   Displays interactive dataframes.) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 403.72 Tm
+(st.table\(\)   Displays static tables.) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 382.96 Tm
+(st.line_chart\(\)   Displays line charts.) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 362.2 Tm
+(st.bar_chart\(\)   Displays bar charts.) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 341.44 Tm
+(st.area_chart\(\)   Displays area charts.) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 320.68 Tm
+(st.scatter_chart\(\)   Displays scatter charts.) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 299.92 Tm
+(st.pyplot\(\)   Displays Matplotlib visualizations.) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 279.16 Tm
+(st.plotly_chart\(\)   Displays Plotly visualizations.) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 258.4 Tm
+(These components are commonly used in Data Science and Data Analytics applications.) Tj
+0 g
+/F2 16.8 Tf
+1 0 0 1 56.69 228.64 Tm
+(7. Streamlit Layout Components) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 206.05 Tm
+(Streamlit provides several layout components that help developers organize the user) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 189.49 Tm
+(interface.) Tj
+0 g
+/F2 12 Tf
+1 0 0 1 56.69 168.73 Tm
+(1. Sidebar \() Tj
+0 g
+/F1 12 Tf
+1 0 0 1 121.38 168.73 Tm
+(st.sidebar) Tj
+0 g
+/F2 12 Tf
+1 0 0 1 173.4 168.73 Tm
+(\)) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 147.97 Tm
+(The sidebar is used to display navigation menus, filters, settings, and other application) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 131.41 Tm
+(controls separately from the main content.) Tj
+0 g
+/F2 12 Tf
+1 0 0 1 56.69 110.65 Tm
+(2. Columns \() Tj
+0 g
+/F1 12 Tf
+1 0 0 1 128.7 110.65 Tm
+(st.columns\(\)) Tj
+0 g
+/F2 12 Tf
+1 0 0 1 194.04 110.65 Tm
+(\)) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 89.89 Tm
+(Columns allow developers to divide the application interface into multiple vertical sections.) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 73.33 Tm
+(They are useful for displaying multiple charts, metrics, or information side by side.) Tj
+ET
+endstream
+endobj
+16 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources 4 0 R /Contents 15 0 R >>
+endobj
+17 0 obj
+<< /Length 4160 >>
+stream
+BT
+0 g
+/F2 12 Tf
+1 0 0 1 56.69 773.2 Tm
+(3. Tabs \() Tj
+0 g
+/F1 12 Tf
+1 0 0 1 105.38 773.2 Tm
+(st.tabs\(\)) Tj
+0 g
+/F2 12 Tf
+1 0 0 1 148.72 773.2 Tm
+(\)) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 752.44 Tm
+(Tabs allow developers to organize application content into different sections. Users can) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 735.88 Tm
+(switch between sections without navigating to separate pages.) Tj
+0 g
+/F2 12 Tf
+1 0 0 1 56.69 715.12 Tm
+(4. Expander \() Tj
+0 g
+/F1 12 Tf
+1 0 0 1 132.05 715.12 Tm
+(st.expander\(\)) Tj
+0 g
+/F2 12 Tf
+1 0 0 1 202.74 715.12 Tm
+(\)) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 694.36 Tm
+(An expander creates a collapsible section. It is useful for displaying additional information) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 677.8 Tm
+(that users can open when required.) Tj
+0 g
+/F2 12 Tf
+1 0 0 1 56.69 657.04 Tm
+(5. Container \() Tj
+0 g
+/F1 12 Tf
+1 0 0 1 133.37 657.04 Tm
+(st.container\(\)) Tj
+0 g
+/F2 12 Tf
+1 0 0 1 203.39 657.04 Tm
+(\)) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 636.28 Tm
+(A container groups multiple UI components together and helps organize the application) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 619.72 Tm
+(layout.) Tj
+0 g
+/F2 12 Tf
+1 0 0 1 56.69 598.96 Tm
+(6. Form \() Tj
+0 g
+/F1 12 Tf
+1 0 0 1 107.37 598.96 Tm
+(st.form\(\)) Tj
+0 g
+/F2 12 Tf
+1 0 0 1 152.03 598.96 Tm
+(\)) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 578.2 Tm
+(Forms allow developers to group multiple input components and submit their values) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 561.64 Tm
+(together using a form submission button.) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 540.88 Tm
+(These layout components make applications more organized and user-friendly.) Tj
+0 g
+/F2 16.8 Tf
+1 0 0 1 56.69 511.12 Tm
+(8. Streamlit Session State) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 488.53 Tm
+(Session State is an important feature in Streamlit that allows developers to maintain) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 471.97 Tm
+(information across application reruns during a user's session.) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 451.21 Tm
+(Normally, Streamlit reruns the Python script when a user interacts with a widget. Without) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 434.65 Tm
+(Session State, ordinary Python variables may be initialized again during each rerun.) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 413.89 Tm
+(Session State helps preserve values such as user inputs, counters, login information, and) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 397.33 Tm
+(chat history.) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 376.57 Tm
+(For example:) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 355.81 Tm
+(import streamlit as stif "count" not in st.session_state:    st.session_state.count = 0if) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 339.25 Tm
+(st.button\("Increase"\):    st.session_state.count += 1st.write\("Count:",) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 322.69 Tm
+(st.session_state.count\)) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 301.93 Tm
+(In this example, the counter value is maintained even when the application reruns after the) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 285.37 Tm
+(button is clicked.) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 264.61 Tm
+(Session State is especially useful for chatbot applications, multi-step forms, and interactive) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 248.05 Tm
+(dashboards.) Tj
+0 g
+/F2 16.8 Tf
+1 0 0 1 56.69 218.29 Tm
+(9. Streamlit for Data Science and Machine Learning) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 195.71 Tm
+(Streamlit is widely used in Data Science and Machine Learning because it allows) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 179.15 Tm
+(developers to convert Python models into interactive applications.) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 158.39 Tm
+(In a typical Machine Learning project, developers train a model using datasets and Python) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 141.83 Tm
+(libraries such as Scikit-learn, TensorFlow, or PyTorch.) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 121.07 Tm
+(After training the model, it can be integrated into a Streamlit application.) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 100.31 Tm
+(Users can provide input values through the application interface, and the trained model) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 83.75 Tm
+(processes those inputs and generates predictions.) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 62.99 Tm
+(For example, a house price prediction application can be developed using Streamlit.) Tj
+ET
+endstream
+endobj
+18 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources 4 0 R /Contents 17 0 R >>
+endobj
+19 0 obj
+<< /Length 4105 >>
+stream
+BT
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 773.2 Tm
+(The user enters details such as:) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 70.76 754.84 Tm
+(Х) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 78.29 754.84 Tm
+(House area.) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 70.76 736.48 Tm
+(Х) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 78.29 736.48 Tm
+(Number of bedrooms.) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 70.76 718.12 Tm
+(Х) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 78.29 718.12 Tm
+(Location.) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 70.76 699.76 Tm
+(Х) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 78.29 699.76 Tm
+(Number of floors.) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 70.76 681.4 Tm
+(Х) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 78.29 681.4 Tm
+(Age of the property.) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 660.64 Tm
+(The Machine Learning model processes the information and predicts the estimated house) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 644.08 Tm
+(price.) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 623.32 Tm
+(Similarly, Streamlit can be used for:) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 70.76 604.96 Tm
+(Х) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 78.29 604.96 Tm
+(Customer churn prediction.) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 70.76 586.6 Tm
+(Х) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 78.29 586.6 Tm
+(Spam email classification.) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 70.76 568.24 Tm
+(Х) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 78.29 568.24 Tm
+(Sentiment analysis.) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 70.76 549.88 Tm
+(Х) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 78.29 549.88 Tm
+(Disease prediction demonstrations.) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 70.76 531.52 Tm
+(Х) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 78.29 531.52 Tm
+(Sales forecasting.) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 70.76 513.16 Tm
+(Х) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 78.29 513.16 Tm
+(Image classification.) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 70.76 494.8 Tm
+(Х) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 78.29 494.8 Tm
+(Recommendation systems.) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 474.04 Tm
+(This makes Streamlit a useful tool for demonstrating Machine Learning projects to users) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 457.48 Tm
+(without requiring them to interact directly with Python code.) Tj
+0 g
+/F2 16.8 Tf
+1 0 0 1 56.69 427.72 Tm
+(10. Streamlit for Artificial Intelligence and Generative AI) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 405.13 Tm
+(Streamlit has become a popular choice for developing AI-powered applications.) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 384.37 Tm
+(It can be integrated with Large Language Models, AI APIs, LangChain, Ollama, Hugging) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 367.81 Tm
+(Face, and other AI frameworks.) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 347.05 Tm
+(Developers can build applications where users interact with AI models through a simple) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 330.49 Tm
+(web interface.) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 309.73 Tm
+(Some common applications include:) Tj
+0 g
+/F2 12 Tf
+1 0 0 1 56.69 288.97 Tm
+(AI Chatbot:) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 124.68 288.97 Tm
+(Users enter questions, and an LLM generates responses.) Tj
+0 g
+/F2 12 Tf
+1 0 0 1 56.69 268.21 Tm
+(PDF Question Answering:) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 208.05 268.21 Tm
+(Users upload PDF documents and ask questions based on) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 251.65 Tm
+(their contents.) Tj
+0 g
+/F2 12 Tf
+1 0 0 1 56.69 230.89 Tm
+(Document Summarization:) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 212.04 230.89 Tm
+(AI models analyze documents and generate summaries.) Tj
+0 g
+/F2 12 Tf
+1 0 0 1 56.69 210.13 Tm
+(Text Generation:) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 155.38 210.13 Tm
+(Users provide prompts, and AI models generate content.) Tj
+0 g
+/F2 12 Tf
+1 0 0 1 56.69 189.37 Tm
+(Image Analysis:) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 151.4 189.37 Tm
+(Users upload images, and AI models analyze their contents.) Tj
+0 g
+/F2 12 Tf
+1 0 0 1 56.69 168.61 Tm
+(Code Assistant:) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 151.37 168.61 Tm
+(Users submit programming questions and receive AI-generated) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 152.05 Tm
+(suggestions.) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 131.29 Tm
+(Streamlit provides useful components such as st.chat_input\(\) and st.chat_message\(\) for) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 114.73 Tm
+(building conversational applications.) Tj
+0 g
+/F2 16.8 Tf
+1 0 0 1 56.69 84.97 Tm
+(11. Streamlit in Retrieval-Augmented Generation \(RAG\)) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 62.39 Tm
+(Streamlit is particularly useful for building the frontend of Retrieval-Augmented Generation) Tj
+ET
+endstream
+endobj
+20 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources 4 0 R /Contents 19 0 R >>
+endobj
+21 0 obj
+<< /Type /Annot /Subtype /Link /Rect [56.69 193.72 370.17 205.96] /Border [0 0 0] /A << /S /URI /URI (https://images.openai.com/static-rsc-4/uL_ajObwpKeYUYf1-vhUfE-O4oy3OBNUzn2Ui6ri3A5y-qXyIIJxap9HF1TYNppvrvdLyChWpC5pn9iz-Sk7iqG6SNUIVxoX0F85YztsibiqWAbtcmwillEpuvgBXWfrEkyicruve9xtj4Cn9rozW1rOiB-aWXs6iFg03HmuoLM?purpose=inline) >> >>
+endobj
+22 0 obj
+<< /Type /Annot /Subtype /Link /Rect [56.69 172.96 123.38 185.2] /Border [0 0 0] /A << /S /URI /URI (https://www.linkedin.com/pulse/creating-gpt-vector-database-powered-fact-checker-david-kettler?utm_source=chatgpt.com) >> >>
+endobj
+23 0 obj
+<< /Length 3499 >>
+stream
+BT
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 773.2 Tm
+(applications.) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 752.44 Tm
+(RAG is an AI technique that combines information retrieval with Large Language Models) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 735.88 Tm
+(to generate responses based on external documents or knowledge sources.) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 715.12 Tm
+(For example, consider a PDF-based RAG application where users can upload multiple) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 698.56 Tm
+(PDF files and ask questions about their contents.) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 677.8 Tm
+(The complete application can be developed using Streamlit for the frontend and Python for) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 661.24 Tm
+(the backend.) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 640.48 Tm
+(The workflow is explained below:) Tj
+0 g
+/F2 12 Tf
+1 0 0 1 56.69 619.72 Tm
+(Step 1: PDF Upload) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 598.96 Tm
+(Users upload one or more PDF documents using Streamlit's st.file_uploader\(\) component.) Tj
+0 g
+/F2 12 Tf
+1 0 0 1 56.69 578.2 Tm
+(Step 2: Text Extraction) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 557.44 Tm
+(The backend extracts text from the uploaded PDF documents using libraries such as) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 540.88 Tm
+(PyPDF or PyMuPDF.) Tj
+0 g
+/F2 12 Tf
+1 0 0 1 56.69 520.12 Tm
+(Step 3: Text Chunking) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 499.36 Tm
+(The extracted text is divided into smaller chunks to make document processing and) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 482.8 Tm
+(retrieval more efficient.) Tj
+0 g
+/F2 12 Tf
+1 0 0 1 56.69 462.04 Tm
+(Step 4: Embedding Generation) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 441.28 Tm
+(An embedding model converts text chunks into numerical vector representations.) Tj
+0 g
+/F2 12 Tf
+1 0 0 1 56.69 420.52 Tm
+(Step 5: Vector Database Storage) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 399.76 Tm
+(The generated embeddings are stored in a vector database such as FAISS or ChromaDB.) Tj
+0 g
+/F2 12 Tf
+1 0 0 1 56.69 379 Tm
+(Step 6: User Query) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 358.24 Tm
+(Users enter questions through Streamlit's chat interface.) Tj
+0 g
+/F2 12 Tf
+1 0 0 1 56.69 337.48 Tm
+(Step 7: Similarity Search) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 316.72 Tm
+(The vector database searches for relevant document chunks based on the user's question.) Tj
+0 g
+/F2 12 Tf
+1 0 0 1 56.69 295.96 Tm
+(Step 8: LLM Response Generation) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 275.2 Tm
+(The retrieved information is passed to an LLM, which generates a response using the) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 258.64 Tm
+(relevant context.) Tj
+0 g
+/F2 12 Tf
+1 0 0 1 56.69 237.88 Tm
+(Step 9: Display the Answer) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 217.12 Tm
+(Streamlit displays the generated response in the web application.) Tj
+0.04 0.39 0.87 rg
+/F1 12 Tf
+1 0 0 1 56.69 196.36 Tm
+(Creating a GPT and vector database-powered fact checker) Tj
+0.04 0.39 0.87 rg
+/F1 12 Tf
+1 0 0 1 56.69 175.6 Tm
+(linkedin.com) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 154.84 Tm
+(Streamlit makes the application interactive and user-friendly, while the backend handles) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 138.28 Tm
+(document processing, embedding generation, retrieval, and LLM integration.) Tj
+0 g
+/F2 16.8 Tf
+1 0 0 1 56.69 108.52 Tm
+(12. Streamlit vs React JS) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 85.93 Tm
+(Streamlit and React JS are both used to develop web application interfaces, but they serve) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 69.37 Tm
+(different purposes.) Tj
+ET
+0.04 0.39 0.87 RG
+0.6 w
+56.69 195.16 m 370.17 195.16 l S
+0.04 0.39 0.87 RG
+0.6 w
+56.69 174.4 m 123.38 174.4 l S
+endstream
+endobj
+24 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources 4 0 R /Contents 23 0 R /Annots [21 0 R 22 0 R] >>
+endobj
+25 0 obj
+<< /Length 5022 >>
+stream
+BT
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 773.2 Tm
+(Feature   Streamlit   React JS) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 752.44 Tm
+(Programming language   Python   JavaScript) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 731.68 Tm
+(Framework type   Python web app framework   JavaScript UI library) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 710.92 Tm
+(Development   Simple and rapid   More frontend development required) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 690.16 Tm
+(UI components   Built-in components   Custom reusable components) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 669.4 Tm
+(Customization   Comparatively limited   Highly customizable) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 648.64 Tm
+(Backend integration   Direct Python integration   Usually through APIs) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 627.88 Tm
+(Best use cases   AI, ML, Data Science   Web applications and complex UIs) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 607.12 Tm
+(Learning curve   Beginner-friendly   Requires frontend knowledge) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 586.36 Tm
+(Streamlit is ideal for quickly developing AI applications, Machine Learning demonstrations,) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 569.8 Tm
+(and dashboards.) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 549.04 Tm
+(React JS is more suitable for applications that require advanced frontend customization,) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 532.48 Tm
+(complex user experiences, and reusable UI components.) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 511.72 Tm
+(Both technologies can also be used together. For example, React JS can serve as the) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 495.16 Tm
+(frontend, while a Python backend handles AI and Machine Learning operations.) Tj
+0 g
+/F2 16.8 Tf
+1 0 0 1 56.69 465.4 Tm
+(13. Advantages of Streamlit) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 442.81 Tm
+(Streamlit provides several advantages for Python developers:) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 64.95 424.45 Tm
+(1.) Tj
+0 g
+/F2 12 Tf
+1 0 0 1 78.29 424.45 Tm
+(Simple Development:) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 203.66 424.45 Tm
+(Applications can be created using basic Python knowledge.) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 64.95 406.09 Tm
+(2.) Tj
+0 g
+/F2 12 Tf
+1 0 0 1 78.29 406.09 Tm
+(Faster Prototyping:) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 192.3 406.09 Tm
+(Developers can quickly demonstrate their ideas.) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 64.95 387.73 Tm
+(3.) Tj
+0 g
+/F2 12 Tf
+1 0 0 1 78.29 387.73 Tm
+(No Separate Frontend Required:) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 266.32 387.73 Tm
+(Basic applications do not require separate HTML,) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 78.29 371.17 Tm
+(CSS, and JavaScript development.) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 64.95 352.81 Tm
+(4.) Tj
+0 g
+/F2 12 Tf
+1 0 0 1 78.29 352.81 Tm
+(Python Ecosystem Support:) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 242.32 352.81 Tm
+(It integrates with many Python libraries.) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 64.95 334.45 Tm
+(5.) Tj
+0 g
+/F2 12 Tf
+1 0 0 1 78.29 334.45 Tm
+(Interactive UI:) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 160.98 334.45 Tm
+(It provides buttons, forms, charts, and input widgets.) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 64.95 316.09 Tm
+(6.) Tj
+0 g
+/F2 12 Tf
+1 0 0 1 78.29 316.09 Tm
+(AI Integration:) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 162.96 316.09 Tm
+(It supports integration with LLMs and Machine Learning models.) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 64.95 297.73 Tm
+(7.) Tj
+0 g
+/F2 12 Tf
+1 0 0 1 78.29 297.73 Tm
+(Data Visualization:) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 188.32 297.73 Tm
+(It provides multiple visualization options.) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 64.95 279.37 Tm
+(8.) Tj
+0 g
+/F2 12 Tf
+1 0 0 1 78.29 279.37 Tm
+(Easy Deployment:) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 185.66 279.37 Tm
+(Applications can be hosted using different cloud platforms.) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 64.95 261.01 Tm
+(9.) Tj
+0 g
+/F2 12 Tf
+1 0 0 1 78.29 261.01 Tm
+(Open Source:) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 160.31 261.01 Tm
+(It is freely available and supported by an active community.) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 58.28 242.65 Tm
+(10.) Tj
+0 g
+/F2 12 Tf
+1 0 0 1 78.29 242.65 Tm
+(File Upload Support:) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 199.64 242.65 Tm
+(It allows users to upload documents and other files for) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 78.29 226.09 Tm
+(processing.) Tj
+0 g
+/F2 16.8 Tf
+1 0 0 1 56.69 196.33 Tm
+(14. Limitations of Streamlit) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 173.75 Tm
+(Although Streamlit is useful, it has some limitations.) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 64.95 155.39 Tm
+(1.) Tj
+0 g
+/F2 12 Tf
+1 0 0 1 78.29 155.39 Tm
+(Limited Frontend Customization:) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 269.63 155.39 Tm
+(Compared with React JS or Angular, advanced UI) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 78.29 138.83 Tm
+(customization can be more difficult.) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 64.95 120.47 Tm
+(2.) Tj
+0 g
+/F2 12 Tf
+1 0 0 1 78.29 120.47 Tm
+(Script Reruns:) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 164.31 120.47 Tm
+(Streamlit reruns the application script when users interact with) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 78.29 103.91 Tm
+(widgets, which developers must account for.) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 64.95 85.55 Tm
+(3.) Tj
+0 g
+/F2 12 Tf
+1 0 0 1 78.29 85.55 Tm
+(Complex Application Management:) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 281.66 85.55 Tm
+(Large applications may require careful code) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 78.29 68.99 Tm
+(organization and state management.) Tj
+ET
+endstream
+endobj
+26 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources 4 0 R /Contents 25 0 R >>
+endobj
+27 0 obj
+<< /Length 4903 >>
+stream
+BT
+0 g
+/F1 12 Tf
+1 0 0 1 64.95 773.2 Tm
+(4.) Tj
+0 g
+/F2 12 Tf
+1 0 0 1 78.29 773.2 Tm
+(Not Ideal for Every Web Application:) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 289 773.2 Tm
+(It is primarily designed for data-focused) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 78.29 756.64 Tm
+(applications rather than every type of commercial web application.) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 64.95 738.28 Tm
+(5.) Tj
+0 g
+/F2 12 Tf
+1 0 0 1 78.29 738.28 Tm
+(Performance Considerations:) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 249.66 738.28 Tm
+(Applications processing large datasets or) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 78.29 721.72 Tm
+(computationally expensive operations may require optimization.) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 64.95 703.36 Tm
+(6.) Tj
+0 g
+/F2 12 Tf
+1 0 0 1 78.29 703.36 Tm
+(Frontend Flexibility:) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 196.31 703.36 Tm
+(Developers have less direct control over frontend behavior than) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 78.29 686.8 Tm
+(with dedicated frontend frameworks.) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 666.04 Tm
+(Despite these limitations, Streamlit remains a powerful choice for Python-based) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 649.48 Tm
+(applications, particularly in AI, ML, and Data Science.) Tj
+0 g
+/F2 16.8 Tf
+1 0 0 1 56.69 619.72 Tm
+(15. Real-World Applications of Streamlit) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 597.13 Tm
+(Streamlit can be used in various domains and industries.) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 70.76 578.77 Tm
+(Х) Tj
+0 g
+/F2 12 Tf
+1 0 0 1 78.29 578.77 Tm
+(Healthcare:) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 146.98 578.77 Tm
+(Medical data visualization and diagnostic model demonstrations.) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 70.76 560.41 Tm
+(Х) Tj
+0 g
+/F2 12 Tf
+1 0 0 1 78.29 560.41 Tm
+(Banking and Finance:) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 206.32 560.41 Tm
+(Financial dashboards, risk analysis, and fraud detection) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 78.29 543.85 Tm
+(demonstrations.) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 70.76 525.49 Tm
+(Х) Tj
+0 g
+/F2 12 Tf
+1 0 0 1 78.29 525.49 Tm
+(Education:) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 143.63 525.49 Tm
+(Interactive learning applications and student performance dashboards.) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 70.76 507.13 Tm
+(Х) Tj
+0 g
+/F2 12 Tf
+1 0 0 1 78.29 507.13 Tm
+(Retail:) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 118.3 507.13 Tm
+(Sales analysis and customer behavior prediction.) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 70.76 488.77 Tm
+(Х) Tj
+0 g
+/F2 12 Tf
+1 0 0 1 78.29 488.77 Tm
+(Manufacturing:) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 168.29 488.77 Tm
+(Production monitoring and predictive maintenance dashboards.) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 70.76 470.41 Tm
+(Х) Tj
+0 g
+/F2 12 Tf
+1 0 0 1 78.29 470.41 Tm
+(Artificial Intelligence:) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 203 470.41 Tm
+(AI chatbots, document assistants, and question-answering) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 78.29 453.85 Tm
+(applications.) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 70.76 435.49 Tm
+(Х) Tj
+0 g
+/F2 12 Tf
+1 0 0 1 78.29 435.49 Tm
+(Data Science:) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 160.32 435.49 Tm
+(Data exploration, visualization, and reporting.) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 70.76 417.13 Tm
+(Х) Tj
+0 g
+/F2 12 Tf
+1 0 0 1 78.29 417.13 Tm
+(Machine Learning:) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 187.65 417.13 Tm
+(Model prediction interfaces and classification applications.) Tj
+0 g
+/F2 16.8 Tf
+1 0 0 1 56.69 387.37 Tm
+(Conclusion) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 364.79 Tm
+(Streamlit is a powerful, open-source Python framework that simplifies the development of) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 348.23 Tm
+(interactive web applications. It allows developers to transform Python scripts into) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 331.67 Tm
+(web-based applications without requiring extensive frontend development knowledge.) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 310.91 Tm
+(Its built-in components, easy integration with Python libraries, data visualization) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 294.35 Tm
+(capabilities, and support for AI and Machine Learning make it an important tool in modern) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 277.79 Tm
+(Python development.) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 257.03 Tm
+(Streamlit is especially valuable for developers working with Data Science, Machine) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 240.47 Tm
+(Learning, Generative AI, and Retrieval-Augmented Generation. It provides a simple way to) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 223.91 Tm
+(create user-friendly interfaces for complex Python applications.) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 203.15 Tm
+(By combining Streamlit with technologies such as LangChain, FAISS, Ollama, Hugging) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 186.59 Tm
+(Face, and Large Language Models, developers can build practical AI-powered) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 170.03 Tm
+(applications such as document assistants, chatbots, and intelligent question-answering) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 153.47 Tm
+(systems.) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 132.71 Tm
+(Therefore, Streamlit is an excellent framework for Python developers who want to move) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 116.15 Tm
+(beyond writing scripts and start building interactive, real-world applications.) Tj
+ET
+endstream
+endobj
+28 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources 4 0 R /Contents 27 0 R >>
+endobj
+xref
+0 29
+0000000000 65535 f
+0000000015 00000 n
+0000000064 00000 n
+0000000185 00000 n
+0000000330 00000 n
+0000000383 00000 n
+0000000480 00000 n
+0000000582 00000 n
+0000004680 00000 n
+0000004790 00000 n
+0000009538 00000 n
+0000009649 00000 n
+0000013050 00000 n
+0000013162 00000 n
+0000016661 00000 n
+0000016773 00000 n
+0000020201 00000 n
+0000020313 00000 n
+0000024525 00000 n
+0000024637 00000 n
+0000028794 00000 n
+0000028906 00000 n
+0000029257 00000 n
+0000029499 00000 n
+0000033050 00000 n
+0000033186 00000 n
+0000038260 00000 n
+0000038372 00000 n
+0000043327 00000 n
+trailer
+<< /Size 29 /Root 1 0 R /Info 3 0 R >>
+startxref
+43439
+%%EOF
